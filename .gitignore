@@ -1,5 +1,4 @@
 # binaries
-server
 *.exe
 *.exe~
 *.dll
