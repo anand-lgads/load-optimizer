@@ -1,0 +1,19 @@
+# binaries
+server
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Go build
+bin/
+dist/
+
+# coverage
+*.out
+coverage.*
+
+# IDE
+.vscode/
+.idea/
